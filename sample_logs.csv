@@ -1,0 +1,12 @@
+timestamp,source_ip,username,event_type,status,bytes_out,hostname
+2026-11-17 10:00:00,192.0.2.45,alex,login_failed,failed,0,WS-014
+2026-11-17 10:01:00,192.0.2.45,alex,login_failed,failed,0,WS-014
+2026-11-17 10:02:00,192.0.2.45,alex,login_failed,failed,0,WS-014
+2026-11-17 10:03:00,192.0.2.45,alex,login_failed,failed,0,WS-014
+2026-11-17 10:04:00,192.0.2.45,alex,login_failed,failed,0,WS-014
+2026-11-17 10:05:00,192.0.2.45,alex,login_success,success,0,WS-014
+2026-11-17 10:07:00,192.0.2.45,alex,privilege_escalation,success,0,WS-014
+2026-11-17 10:09:00,192.0.2.45,alex,sensitive_file_access,success,0,FILE-SRV-02
+2026-11-17 10:12:00,192.0.2.45,alex,network_transfer,success,2500000,WS-014
+2026-11-17 10:20:00,198.51.100.23,sam,login_success,success,0,WS-021
+2026-11-17 10:25:00,198.51.100.23,sam,file_access,success,0,FILE-SRV-02
